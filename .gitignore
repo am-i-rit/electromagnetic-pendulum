@@ -4,4 +4,8 @@
 ~*.lck
 *.kicad-save-*
 .DS_Store
-
+*.gbr
+*drl
+*.gbrjob
+/.claude
+AGENTS.md
